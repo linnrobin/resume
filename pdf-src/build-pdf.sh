@@ -30,9 +30,16 @@ if [ -z "$CHROME" ]; then
   exit 1
 fi
 
+# Visible build-version footer: "resume <sha>[+dirty] <date>" replaces BUILD_STAMP.
+SHA="$(git rev-parse --short HEAD)"
+[ -n "$(git status --porcelain -- "$SRC")" ] && SHA="$SHA+dirty"
+STAMPED="$(mktemp --suffix=.html)"
+trap 'rm -f "$STAMPED"' EXIT
+sed "s/BUILD_STAMP/$SHA $(date +%F)/" "$SRC" > "$STAMPED"
+
 echo "Rendering $SRC -> $OUT  (via $CHROME)"
 "$CHROME" --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
-  --print-to-pdf="$OUT" "file://$PWD/$SRC" 2>/dev/null
+  --print-to-pdf="$OUT" "file://$STAMPED" 2>/dev/null
 
 # Report result (page count if pdfinfo is available).
 if command -v pdfinfo >/dev/null; then

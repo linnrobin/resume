@@ -22,7 +22,7 @@
             line-height: 1.25;
             color: #000;
             background: white;
-            padding: 0.5in;
+            padding: 0.2in 0.3in;
         }
 
         h1 {
@@ -51,7 +51,7 @@
         }
 
         section {
-            margin-bottom: 6pt;
+            margin-bottom: 3pt;
         }
 
         h2 {
@@ -61,7 +61,7 @@
             border-bottom: 1px solid #000;
             padding-bottom: 2pt;
             margin-bottom: 4pt;
-            margin-top: 6pt;
+            margin-top: 4pt;
         }
 
         .job {
@@ -134,38 +134,21 @@
 </head>
 <body>
     <h1>ROBIN WIDJAJA</h1>
-    <div class="subtitle">AI Solutions Architect & Technical Delivery Lead</div>
+    <div class="subtitle">Technical Delivery &amp; Implementation Lead · AI Systems · PMP</div>
     <div class="summary">
-        PMP-certified · 12+ years SDLC · Designs and ships production software by architecting and directing agentic AI
+        PMP-certified · 12+ years delivering software for clients · Takes systems to production and runs them
     </div>
     <div class="contact">
-        Medan, Indonesia · robinsalim@yahoo.com · +62 851-0188-8201 · linkedin.com/in/robin-salim · github.com/linnrobin
-    </div>
+        Medan, Indonesia · robinsalim@yahoo.com · +62 851-0188-8201 · linkedin.com/in/robin-salim · github.com/linnrobin · robin.ingo.io    </div>
 
     <section>
         <h2>PROFILE</h2>
         <p style="font-size: 9pt; line-height: 1.25; margin-bottom: 3pt;">
-            I own software products end to end — architecture, technical decisions, quality, and delivery — using AI agents as leverage to accelerate implementation while I stay on system design and correctness. PMP-certified with 12+ years leading software delivery across healthcare, retail, fintech, gaming, and ad-tech, including roles at Singapore-based companies. I founded and run a software company and have systems in daily production use by paying customers.
+            I lead software delivery end to end — discovery, scope and plan, build, UAT, go-live and the support after — and I stay close enough to the technology to make the calls that keep a project on track. PMP-certified with 12+ years across healthcare, retail, fintech, gaming and ad-tech, including roles at Singapore-based companies. I founded and run a software company whose systems are in daily use by paying customers.
         </p>
         <p style="font-size: 9pt; line-height: 1.25;">
-            Recently I've designed and shipped a portfolio of production-grade systems — an AI software-delivery platform, a clinic medical-records system, and a pharmacy ERP — with an emphasis on safe, auditable, scalable design. I decide what to build, choose the architecture, and make sure it ships correctly.
+            Over the past year I have taken a portfolio of systems to production — a pharmacy ERP, a client billing portal, a client's multi-tenant platform and the platform that runs a team of AI agents. I direct AI coding agents for the build; I own the plan, the architecture, quality and the go-live gates.
         </p>
-    </section>
-
-    <section>
-        <h2>FLAGSHIP — INDEPENDENT AI SYSTEMS (DESIGNED & DIRECTED)</h2>
-        <div class="venture">
-            <span class="venture-title">AI software-delivery platform.</span>
-            <span class="venture-desc">Designed a self-modifying multi-agent system that writes and revises its own code under a four-layer safety controller (kill-switch, approval gate, protected-file boundaries, health checks) with a full audit trail for traceability. Owned the architecture, safety model, and evaluation. Actively deployed; Python / FastAPI.</span>
-        </div>
-        <div class="venture">
-            <span class="venture-title">Private AI model studio & evaluation.</span>
-            <span class="venture-desc">Built a private, on-demand LLM inference stack (open models on rented GPUs) and designed a deterministic evaluation framework — objective scorers, no LLM-judge — to benchmark fine-tuned domain models against leading commercial baselines on quality and cost. Owned the architecture and evaluation methodology.</span>
-        </div>
-        <div class="venture">
-            <span class="venture-title">Shared GPU control plane.</span>
-            <span class="venture-desc">Designed the job-routing and GPU-lifecycle infrastructure (queue, leasing, auto-recovery) that powers the systems above — built for reliability and cost efficiency.</span>
-        </div>
     </section>
 
     <section>
@@ -175,12 +158,12 @@
             <div class="job-desc">Scope beyond the title: architecture and operations across AWS, Cloudflare and MongoDB Atlas — reliability, monitoring and cost; delivery across development and SEO teams (Agile/Jira); primary technical contact for the Singapore stakeholder group, working async and written-first.</div>
         </div>
         <div class="job">
-            <div class="job-title">Director & Solution Lead — PT Informasi Guna Optima (nesiagame), Medan · 2014 – Present</div>
+            <div class="job-title">Director &amp; Solution Lead — PT Informasi Guna Optima (inGO / nesiagame), Medan · 2014 – Present</div>
             <div class="job-desc">The software company I founded and run. Own client engagements end to end for 10+ organisations — scoping and commercial structure (fixed-price and time &amp; material), discovery workshops, architecture, then delivery through build, UAT and go-live; proof-of-concepts to settle build-versus-buy before budget is committed. Earlier: IT Support &amp; Infrastructure intern, Sparkstation, Singapore (2012); Freelance Web Developer, Indonesia/Taiwan (2007–2011).</div>
         </div>
         <div class="job">
             <div class="job-title">Project Manager — INTNT.AI, Singapore (Remote) · Dec 2022 – Jun 2023</div>
-            <div class="job-desc">Led delivery of an LLM-powered chatbot, coordinating engineers, data scientists, and product owners across Singapore-based teams; owned scope, timeline, and risk.</div>
+            <div class="job-desc">Led delivery of an LLM-powered chatbot, coordinating engineers, data scientists, and product owners across Singapore-based teams; owned scope, timeline, and risk. Client stakeholders included IHH Healthcare, DBS and FWD Insurance.</div>
         </div>
         <div class="job">
             <div class="job-title">Head Programmer — PT AIG, Tangerang Selatan (Hybrid/Remote) · Aug 2020 – Aug 2022</div>
@@ -189,10 +172,26 @@
     </section>
 
     <section>
+        <h2>AI SYSTEMS I LEAD AND RUN</h2>
+        <div class="venture">
+            <span class="venture-title">LLM task assistant with human approval.</span>
+            <span class="venture-desc">Turns everyday chat messages (Indonesian and English) into structured tasks; nothing is written without a person's approval. Measured at 95% acceptance across 42 tasks on a purpose-built evaluation harness; 234 automated tests. Piloted from July 2026.</span>
+        </div>
+        <div class="venture">
+            <span class="venture-title">AI agent operations platform.</span>
+            <span class="venture-desc">Runs about fifteen AI agents in parallel on shared hardware — a memory-aware job scheduler with hard per-job limits (no machine-wide outage since October), cross-agent coordination with escalation to a person, budget caps on model spend, and a blind review panel of 13+ models from different vendors for high-stakes decisions. Changes the agents make to their own code pass a four-layer safety controller (kill-switch, approval gate, protected files, health checks) with a full audit trail.</span>
+        </div>
+        <div class="venture">
+            <span class="venture-title">Private model serving &amp; evaluation.</span>
+            <span class="venture-desc">On-demand LLM inference on rented GPUs, with a deterministic evaluation framework — objective scorers, no LLM judge — that benchmarks fine-tuned models against commercial ones on quality and cost.</span>
+        </div>
+    </section>
+
+    <section>
         <h2>SHIPPED SYSTEMS — RUNNING IN PRODUCTION</h2>
         <div class="venture">
-            <span class="venture-title">Clinic EMR — live.</span>
-            <span class="venture-desc">Multi-tenant clinical platform — registration, queue, consultation notes, ICD-10 diagnosis, prescriptions, WHO paediatric growth z-scores and billing, integrated with the pharmacy system over a token-authenticated API. In production use at a GP practice in Tanjung Balai. Next.js / Prisma / PostgreSQL.</span>
+            <span class="venture-title">Clinic EMR — pilot.</span>
+            <span class="venture-desc">Multi-tenant clinical platform — registration, queue, consultation notes, ICD-10 diagnosis, prescriptions, WHO paediatric growth z-scores and billing, integrated with the pharmacy system over an authenticated API. In pilot at a GP practice in Tanjung Balai.</span>
         </div>
         <div class="venture">
             <span class="venture-title">Pharmacy ERP — live.</span>
@@ -200,35 +199,43 @@
         </div>
         <div class="venture">
             <span class="venture-title">Retail ERP &amp; POS — live.</span>
-            <span class="venture-desc">Offline-tolerant ERP for a working retail business: point of sale, inventory, a durable job queue and sync recovery for intermittent connectivity, delivered as a PWA. Node 22 / Fastify / PostgreSQL 16 / React.</span>
+            <span class="venture-desc">Offline-tolerant ERP for a working retail business: point of sale, inventory, and sync recovery for intermittent connectivity, delivered as a PWA.</span>
         </div>
         <div class="venture">
             <span class="venture-title">Client billing portal — live.</span>
-            <span class="venture-desc">Multi-tenant cost allocation and monthly invoicing across 7 client accounts — deterministic direct/shared/custom split, published statements, access-controlled. Python / Flask / SQLite.</span>
+            <span class="venture-desc">Multi-tenant cost allocation and monthly invoicing across 7 client accounts — deterministic direct/shared/custom split, published statements, access-controlled.</span>
         </div>
         <div class="venture">
-            <span class="venture-title">LLM extraction service with human approval — live pilot.</span>
-            <span class="venture-desc">Turns natural-language messages into structured tasks, with every write gated by explicit human approval. Measured at 95% acceptance across 42 tasks against a purpose-built evaluation harness; 234 automated tests. Running continuously since July 2026.</span>
+            <span class="venture-title">Client multi-tenant platform — production launch.</span>
+            <span class="venture-desc">Took a client's platform to production on AWS: automated release gates on every deploy (environment parity, DNS and data-leak checks), a Cloudflare-fronted origin with no direct inbound access, two payment providers with automatic failover and spending caps, and white-label hosting of many partner sites from one engine.</span>
         </div>
         <div class="venture">
             <span class="venture-title">Real-time multi-game platform.</span>
-            <span class="venture-desc">A browser-based platform (lobby, wallet, accounts, live play) architected for expansion via partner APIs. Equity stake; technical lead.</span>
+            <span class="venture-desc">A browser-based platform (lobby, accounts, live play) architected for expansion via partner APIs. Equity stake; technical lead.</span>
         </div>
         <div class="venture">
-            <span class="venture-title">QR-ordering SaaS for restaurants (FBQR).</span>
-            <span class="venture-desc">Architected a multi-tenant SaaS platform — QR menu & ordering, kitchen display, payment integration (Midtrans/QRIS), real-time order updates, and food-delivery-platform integrations (GrabFood / GoFood / ShopeeFood). In development.</span>
+            <span class="venture-title">Marketing measurement — live.</span>
+            <span class="venture-desc">Paid-social measurement for an agency's clients: daily spend verification against a ledger (a failed read is never recorded as zero), server-to-server conversion tracking with anomaly alerts, and sign-up reports that match an independent system exactly. Found a defect that had understated a day's spend 13×, and traced a zero-sign-up incident to an old-browser bug, driving the production fix.</span>
+        </div>
+        <div class="venture">
+            <span class="venture-title">Hosted multi-user app — live.</span>
+            <span class="venture-desc">Per-user subdomains with Google sign-in; fixed multi-device sync and data-loss bugs from real user reports and hardened the offsite backups.</span>
+        </div>
+        <div class="venture">
+            <span class="venture-title">QR-ordering SaaS for restaurants (FBQR) — in development.</span>
+            <span class="venture-desc">QR menu and ordering, kitchen display, QRIS payments and GrabFood / GoFood / ShopeeFood integration.</span>
         </div>
         <div class="venture">
             <span class="venture-title">Additional systems:</span>
-            <span class="venture-desc">a market-signal pipeline with <b>pre-registered backtests</b> and data-integrity auditing; forecasting and funnel decomposition over live paid-acquisition spend (CTR decay, intraday curves, server-side conversion measurement); an image/video generation pipeline with LoRA fine-tuning on gated, deduplicated training sets and an A/B promotion gate; a DNS / subdomain-takeover scanner for auditing infrastructure you own.</span>
+            <span class="venture-desc">a trading-strategy research pipeline where every rule is <b>pre-registered</b> before it is tested on Indonesian market data with real trading costs, and kept or dropped on the numbers; an image/video generation pipeline with LoRA fine-tuning and an A/B promotion gate; a subdomain-takeover scanner for auditing your own infrastructure.</span>
         </div>
     </section>
 
     <section>
         <h2>KEY ACHIEVEMENTS</h2>
-        <div class="achievement">• Independently architected and delivered production systems across AI infrastructure, healthcare, and real-time platforms — designing each system and directing AI to build it.</div>
-        <div class="achievement">• Built safety and auditability controls for self-modifying AI (guardrails, approval gates, audit trails) from real failure-and-recovery experience.</div>
-        <div class="achievement">• Run production systems for paying customers — a clinic EMR, a pharmacy ERP, a retail ERP and a client billing portal — carrying real operational data daily, not demos.</div>
+        <div class="achievement">• Run production systems for paying customers — a pharmacy ERP, a retail ERP and a client billing portal — carrying real operational data daily, not demos.</div>
+        <div class="achievement">• Took a client's multi-tenant platform to production with release gates, payment failover and edge protection in place from day one.</div>
+        <div class="achievement">• Built safety and approval controls for AI that acts on people's behalf or changes its own code — guardrails, human approval gates, audit trails.</div>
         <div class="achievement">• Led complex integrations (payment gateways, WhatsApp, Twilio, BPJS, game providers) and distributed teams through COVID-era remote delivery.</div>
     </section>
 
@@ -236,12 +243,16 @@
         <h2>SKILLS</h2>
         <div class="skills-section">
             <div class="skill-category">
-                <span class="skill-label">Core (hands-on, current):</span>
-                System & solution architecture · Multi-tenant SaaS architecture · Agentic AI orchestration & multi-agent design · Technical evaluation & QA of AI output · Data modeling · REST API & system integration · Cloud operations (AWS) · Security & auditability · Agile/Scrum/Kanban delivery (PMP) · HTML
+                <span class="skill-label">Delivery:</span>
+                Agile / Scrum / Kanban delivery (PMP) · Discovery &amp; scoping · Release &amp; go-live gates · Risk &amp; change control · Client &amp; stakeholder management · Jira / Confluence
             </div>
             <div class="skill-category">
-                <span class="skill-label">Delivered with AI orchestration (architected & directed):</span>
-                Python · TypeScript / Next.js / React · Node.js · PostgreSQL · Docker · AI model fine-tuning & evaluation · GPU inference
+                <span class="skill-label">Technical (current):</span>
+                Solution &amp; multi-tenant SaaS architecture · Agentic AI orchestration · Evaluation &amp; QA of AI output · REST API &amp; system integration · Payment integration · Cloud operations (AWS, Cloudflare) · Security &amp; auditability
+            </div>
+            <div class="skill-category">
+                <span class="skill-label">Delivered with AI orchestration (architected &amp; directed):</span>
+                Python · TypeScript / Next.js / React · Node.js · PostgreSQL · Docker · AI model fine-tuning &amp; evaluation · GPU inference
             </div>
             <div class="skill-category">
                 <span class="skill-label">Foundational (historical, 2007–2020):</span>
@@ -251,21 +262,23 @@
     </section>
 
     <section>
-        <h2>CERTIFICATIONS</h2>
+        <h2>CERTIFICATIONS &amp; EDUCATION</h2>
         <div class="cert">Project Management Professional (PMP) — Project Management Institute (2019, valid through 2028, Credly-verified)</div>
         <div class="cert">RHCSA — Red Hat Certified System Administrator (2016)</div>
         <div class="cert">Scrum Fundamentals Certified — SCRUMstudy (2018)</div>
         <div class="cert">Full-Stack JavaScript Immersive — Hacktiv8 (2020)</div>
+        <div class="education"><b>Education:</b> Bachelor's Degree, Computer Science — Fu Jen Catholic University, Taipei (2006–2010)</div>
     </section>
 
     <section>
-        <h2>EDUCATION</h2>
-        <div class="education">Bachelor's Degree, Computer Science — Fu Jen Catholic University, Taipei (2006–2010)</div>
+        <h2>LANGUAGES &amp; WORK AUTHORISATION</h2>
+        <div class="languages">Bahasa Indonesia (native) · English — IELTS General Training 7.0 (L 7.0 · R 7.5 · W 6.5 · S 7.0, 2025) · Mandarin (professional working) · Hokkien</div>
+        <div class="languages" style="margin-top:2pt">Taiwan Employment Gold Card approved (Nov 2026) — open work permit, no sponsorship needed.</div>
     </section>
 
     <section>
-        <h2>LANGUAGES</h2>
-        <div class="languages">Bahasa Indonesia (native) · English — IELTS General Training 7.0 (L 7.0 · R 7.5 · W 6.5 · S 7.0, 2025) · Mandarin · Hokkien</div>
+        <h2>INTERESTS</h2>
+        <div class="languages">AI music — a four-song Mandarin EP made with AI music generation, plus a karaoke-video pipeline I built; YouTube @linnrobin. <span style="float:right;font-size:6.5pt;color:#888">resume BUILD_STAMP</span></div>
     </section>
 </body>
 </html>
